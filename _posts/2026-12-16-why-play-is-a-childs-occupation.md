@@ -33,10 +33,10 @@ title: "Why Play is A Child's Occupation"
 
 - 4 types of toys:
   
-  - 1. Coordination toys: Motor tasks that may be difficult for a child (e.g., sewing, tying shoelaces, buttoning clothes...) 
-  - 2. Construction toys: Designed deliberately so that the end product is undetermined (e.g. Lego blocks, building train tracks, Bob the Builder construction toolkits...) 
-  - 3. Reconstruction toys: Self-correcting materials that can be taken apart and reassembled (e.g. Puzzles（拼圖）, Jenga (曡曡樂), 黑白棋...)
-  - 4. Classification toys: Materials that require matching, patterning, and grouping (e.g. dominoes, beads (串珠)) 
+  - Coordination toys: Motor tasks that may be difficult for a child (e.g., sewing, tying shoelaces, buttoning clothes...) 
+  - Construction toys: Designed deliberately so that the end product is undetermined (e.g. Lego blocks, building train tracks, Bob the Builder construction toolkits...) 
+  - Reconstruction toys: Self-correcting materials that can be taken apart and reassembled (e.g. Puzzles（拼圖）, Jenga (曡曡樂), 黑白棋...)
+  - Classification toys: Materials that require matching, patterning, and grouping (e.g. dominoes, beads (串珠)) 
   
 - Age-appropriate toys: How do we choose the "correct" toys for children?
 
