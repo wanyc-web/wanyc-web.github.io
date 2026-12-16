@@ -1,4 +1,4 @@
-# Yu Ching — Occupational Therapy website
+# YC — Occupational Therapy website
 
 A plain GitHub Pages website. Home, About and Posts are Markdown files, so ordinary edits do not require changing the design code.
 
