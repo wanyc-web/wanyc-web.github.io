@@ -10,13 +10,13 @@ Since surgeons use ORIF for reducing and fixating, could they use CREF for other
 
 ## Some key terms:
 
-- Fracture (骨折): [Abbreviated as # in medical notes]
-- Closed Fracture (閉合性骨折): [Broken bones do not penetrate our skin.]
-- Open Fracture (開放性骨折): [There is an open wound of the skin and soft tissues, leading into the fracture. So, we can see these structures with the naked eye. It carries a higher risk of infection and greater blood loss than its closed counterpart.]
-- CR: [Closed Reduction: Conservative treatment done under anaesthesia (麻醉) and radiographic guidance (X-ray, MRI, CT scan) via temporary traction to pull the fractured bone, then prescribing Plaster of Paris (PoP,石膏).]
-- OR: [Open Reduction: Surgical manipulation to restore the normal bone alignment and approximate the broken ends.]
-- IF: [Internal Fixation: Using pins, screws and plates, based on the type of # sustained. E.g. Long bone fracture -> use plates, Small bone fragments -> use pins]
-- EF: [External Fixation: Using PoP or orthoses (矯具) to immobilise the injured bones and restrict joint movement, to promote bone healing. It is useful for compound fractures with soft tissue damage, requiring exposure of the fracture site for wound care & infection control.]
+- Fracture (骨折): Abbreviated as # in medical notes.
+- Closed Fracture (閉合性骨折): Broken bones from the fracture do not penetrate our skin.
+- Open Fracture (開放性骨折): There is an open wound of the skin and soft tissues, leading into the fracture. So, we can see these structures with the naked eye. It carries a higher risk of infection and greater blood loss than its closed counterpart.
+- CR (Closed Reduction): Conservative treatment done under anaesthesia (麻醉) and radiographic guidance (X-ray, MRI, CT scan) via temporary traction to pull the fractured bone, then prescribing Plaster of Paris (PoP,石膏).
+- OR (Open Reduction): Surgical manipulation to restore the normal bone alignment and approximate the broken ends.]
+- IF (Internal Fixation): Using pins, screws and plates, based on the type of # sustained. E.g. Long bone fracture -> use plates, Small bone fragments -> use pins]
+- EF (External Fixation): Using PoP or orthoses (矯具) to immobilise the injured bones and restrict joint movement, to promote bone healing. It is useful for compound fractures with soft tissue damage, requiring exposure of the fracture site for wound care & infection control.
 
 ## What I learnt:
 
@@ -34,13 +34,13 @@ Since surgeons use ORIF for reducing and fixating, could they use CREF for other
 
 ## Why this matters in OT:
 
-- Preserve the function of surrounding muscle, joints, and bones while the fracture is healing. 
-- Graded exercise programs could help with bone strengthening, through the active usage of the injured area, promoting functional restoration. However, it is key to consult with the MD (Doctor of Medicine) as to when the bone would be fully healed and exercise is appropriate.
+- Preserve the function of surrounding muscles, joints, and bones while the fracture is healing. 
+- Graded exercise programs could help with bone strengthening through the active use of the injured area, promoting functional restoration. However, it is key to consult with the MD (Doctor of Medicine) as to when the bone would be fully healed and exercise is appropriate.
 
 ## Useful References: 
 
 - Solomon, L., Warwick, D.J., & Nayagam, S. (2001). Apley’s System Of
-Orthopaedics And Fracture (8th ed.). London: Arnold.
+Orthopaedics and Fractures (8th ed.). London: Arnold.
 - Salter, R.B. (1999). Textbook of Disorders and Injuries of the
 Musculoskeletal System, 3rd Ed., Baltimore, Md.: Williams & Wilkins.
 - Nordin, M. & Frankel, V.H. (2001). Basic Biomechanics of the
