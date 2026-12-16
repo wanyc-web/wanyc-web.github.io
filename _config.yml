@@ -1,0 +1,7 @@
+title: Yu Ching
+subtitle: Occupational Therapy student
+lang: en
+markdown: kramdown
+permalink: /posts/:title/
+exclude:
+  - README.md
