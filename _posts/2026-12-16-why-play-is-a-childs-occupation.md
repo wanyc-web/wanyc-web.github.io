@@ -10,8 +10,8 @@ title: "Why Play is A Child's Occupation"
 
 ## Some key terms:
 
-- Occupation (職業): The meaningful activities that fill our lives, not limited to work, but also including leisure. For example, 
-- Play: Voluntary recreational activity pursued without ulterior purpose (non-obligatory), bringing enjoyment, satisfaction, and challenges to the child. When playing, the child should be free from stressors (e.g. hunger, fatigue, illness, parental disharmony). It is recognised by the United Nations High Commissioner for Human Rights (聯合國) as a right for every child. 
+- Occupation (職業): The meaningful activities that fill our lives, not limited to work, but also including leisure.
+- Play: Voluntary recreational activity pursued without ulterior purpose (non-obligatory), bringing enjoyment, satisfaction, and challenges to the child. When playing, the child should be free from stressors (e.g. hunger, fatigue, illness, parental disharmony). It is recognised in Article 31 of the United Nations Convention on the Rights of the Child (聯合國《兒童權利公約》) as a right for every child. 
 - Playfulness: Flexibility and spontaneity when playing and through social interaction with peers. When in-game, a child demonstrates curiosity, imagination, creativity, and joy. They are able to change the flow of play and take charge of the situation. 
 
 ## What I learnt:
@@ -57,7 +57,7 @@ title: "Why Play is A Child's Occupation"
 - Choosing toys: Emphasise the benefit of "true toys" (e.g. blocks, dolls, cooking sets...) so children can fully unleash their imagination, over "passive toys" (e.g. smartphones, iPads...)
 
 - Common Q&A in paediatrics: 
-  - Q: My child is bored. Why can't I give my child my phone/ iPad to play with when taking the MTR or waiting for our meal to be served in a restaraunt? 
+  - Q: My child is bored. Why can't I give my child my phone/ iPad to play with when taking the MTR or waiting for our meal to be served in a restaurant? 
   - A: Limited social or interpersonal skills can be trained, although they may develop minimal cognitive functions. Better alternatives include reading them storybooks, playing peek-a-boo (for toddlers), or drawing on scrap paper.... 
 
 ## Useful References:
