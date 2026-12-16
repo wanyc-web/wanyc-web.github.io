@@ -17,7 +17,7 @@ Since surgeons use ORIF for reducing and fixating, could they use CREF for other
 - CR (Closed Reduction): Conservative treatment done under anaesthesia (麻醉) and radiographic guidance (X-ray, MRI, CT scan) via temporary traction to pull the fractured bone, then prescribing Plaster of Paris (PoP,石膏).
 - OR (Open Reduction): Surgical manipulation to restore the normal bone alignment and approximate the broken ends.
 - IF (Internal Fixation): Using pins, screws and plates, based on the type of # sustained. E.g. Long bone fracture -> use plates; small bone fragments -> use pins.
-- EF (External Fixation): Using PoP or orthoses (矯具) to immobilise the injured bones and restrict joint movement, to promote bone healing. It is useful for compound fractures with soft tissue damage, requiring exposure of the fracture site for wound care & infection control.
+- EF (External Fixation): Using pins or wires inserted into the bone and connected to an external frame to hold the fracture in alignment while it heals. It is useful for compound fractures with soft tissue damage, as the fracture site remains accessible for wound care & infection control.
 
 ## What I learnt:
 
