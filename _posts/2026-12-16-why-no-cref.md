@@ -30,6 +30,7 @@ Since surgeons use ORIF for reducing and fixating, could they use CREF for other
 <img width="546" height="294" alt="image" src="https://github.com/user-attachments/assets/a9da5112-d119-477d-9bc8-72d774bcf878" />
 
 - Internal Fixation: 
+
 <img width="331" height="353" alt="image" src="https://github.com/user-attachments/assets/246efcf8-d3c8-418c-9ee1-50ff48f5637c" />
 <img width="378" height="280" alt="image" src="https://github.com/user-attachments/assets/1a8d2208-194f-43dd-aa36-30b8a97385c6" />
 
