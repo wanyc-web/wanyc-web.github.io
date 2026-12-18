@@ -1,10 +1,12 @@
-## layout: post
-## title: Conference Notes: The 3rd International Conference on Education Innovations in Health Sciences and Clinical Education, The Hong Kong Polytechnic University.
+---
+layout: post
+title: Conference Notes: The 3rd International Conference on Education Innovations in Health Sciences and Clinical Education, The Hong Kong Polytechnic University.
+---
 
 ## Some key terms: 
-- Person-Environment-Occupation (PEO) model: A model in Occupational Therapy developed by a group of Canadian researchers from McMaster University in 1996. It describes "Occupational Performance" as the fit between a person, their environment, and the occupations[^1] they are expected to or want to engage in. If participation is difficult, the problem may not be only within the client/patient; changing the environment or the occupation can also improve the fit. (E.g. A child with ADHD (過度活躍症) finds it challenging to complete a writing test. The "issue" may lie within the child him/herself due to the condition, but it may also be within the environment, or the task of completing the exam in an hour. So, we could put the child in a quieter room, or apply for extra time arrangements.)
+- Person-Environment-Occupation (PEO) model: A model in Occupational Therapy developed by a group of Canadian researchers from McMaster University in 1996. It describes "Occupational Performance" as the fit between a person, their environment, and the occupations[^1] they are expected to or want to engage in. If participation is difficult, the problem may not be only within the client/patient; changing the environment or the occupation can also improve the fit. (E.g. A child with ADHD (過度活躍症) finds it challenging to complete a writing test. The "issue" may lie with the child due to the condition, but it may also lie in the environment or in the task of completing the exam in an hour. So, we could put the child in a quieter room, or apply for extra time arrangements.)
 
-- Therapeutic Relationship (治療關係) : 
+- Therapeutic Relationship (治療關係): The client's recovery process/adaptation to disability requires not only professional expertise, but also an empathetic partner who is willing to feel his/her fear, uncertainty, or despair and to provide support, encouragement, and hope, alongside the skills of daily living. A positive relationship allows mutual trust between the client and therapist, facilitating progression in the rehabilitation process. 
 
 ## Some background on the conference: 
 - Sponsored by PolyU's Teaching Development Grant 2025 - 2028, the conference was held to share innovative teaching and clinical-education practices, linking together educators, clinicians, researchers, and students in health-sciences education. Keynote speakers, including Professor Aliki Thomas and Professor Grace Ngai, amongst others, emphasised how health-sciences teaching should evolve with the times, especially with the rise of AI, to craft an inclusive learning environment for all.
@@ -13,7 +15,7 @@
 
 - 1. Hong Kong Academy of Medicine (HKAM) - How We Use AI in Medicine as Future Professionals 
 
-  -   Dr Hing Yu So emphasised that AI should not simply be added to pedagogy in medicine or health-sciences disciplines as a new tool. Instead, medical training itself needs to change, as AI is already changing how doctors and patients think, communicate, and make clinical decisions. For example, patients nowadays may follow AI's advice blindly when first confronted with symptoms, and believe that AI is the sole truth, despite the fact that AI cannot be used entirely as medical advice.  
+  -   Dr Hing Yu So emphasised that AI should not simply be added to pedagogy in medicine or health-sciences disciplines as a new tool. Instead, medical training itself needs to change, as AI is already changing how doctors and patients think, communicate, and make clinical decisions. For example, patients may follow AI's advice blindly when first confronted with symptoms and believe it is the sole truth, even though AI cannot be used entirely as medical advice.  
 
   - Impact on teaching and learning: Trainees must show that they understand a case fully, rather than copying an AI-generated answer and submitting it as their own work. For lecturers, they would also need to model responsible AI usage and judge trainees fairly. During clinical placements, hospitals and non-governmental organisations (NGOs) should also emphasise organisational policies on privacy, ethics, accountability, and when AI may be used. 
 
@@ -25,7 +27,7 @@
   
   - Highlights of the Hospital: It includes 11 games, 5 scenarios (Clinical Practicum Orientation, Challenges of Delirium, Managing Multitasks, Prevention of Errors, Potential Heart Attack), and 1200+ randomised combinations, designed to simulate a complex, chaotic multi-bed ward so students practise situation awareness, prioritisation, decision-making, communication and flexibility under disruption. Cantonese speech recognition and voice recording let students respond to avatar patients or ward staff before acting, and MCQs appear after actions for student reflection. 
   
-  - User interface: An immersive Virtual Reality (VR) headset with a handheld controller was built in Unity Pro. The virtual ward has 3 cubicles with 6 beds each. Cues such as a ringing call bell, clinical pitfalls, patient deployment and emergency incidents further train students' non-technical skills, such as situational awareness, flexibility in emergencies, decision-making, and communication.
+  - User interface: An immersive Virtual Reality (VR) headset with a handheld controller was built in Unity Pro. The virtual ward has 3 cubicles, each with 6 beds. Cues such as a ringing call bell, clinical pitfalls, patient deployment and emergency incidents further train students' non-technical skills, such as situational awareness, flexibility in emergencies, decision-making, and communication.
 
 - 3. The Hong Kong Polytechnic University's Department of Applied Social Sciences (APSS): Incorporation of a Virtual Assistant in Students' Learning Journey
 
