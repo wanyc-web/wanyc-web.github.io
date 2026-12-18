@@ -51,7 +51,7 @@ title: Conference Notes - The 3rd International Conference on Education Innovati
 
 - In times of rapidly evolving technology, AI can support our clinical reasoning, but it cannot replace the therapeutic relationship, observations, and, most importantly, our professional judgement. A competent occupational therapist still needs to understand the client's routines, values, and home environment to design tailored interventions and promote rehabilitation. Regarding accessibility, just as learning support in different formats can facilitate students' understanding of lecture content, patient education or exercise programs may also need to be provided in various modes, such as step-by-step instructions, verbally guided recall (e.g. [MoCA test](https://www.med.cuhk.edu.hk/press-releases/cuhk-pioneers-in-developing-standardised-tests-for-screening-cognitive-impairment-in-the-ageing-population-in-hong-kong) for dementia screening), short videos, or picturebook formats.  
 
-- All in all, the conference reminded me that participation is not only about riding the person of their disabilities and "fixing" them; it is also about designing environments and occupations that people can actually take part in.
+- All in all, the conference reminded me that participation is not only about ridding the person of their disabilities and "fixing" them; it is also about designing environments and occupations that people can actually take part in.
 
 ## Useful References: 
 
