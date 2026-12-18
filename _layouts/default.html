@@ -4,6 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="Learning notes and reflections by Yu Ching, an Occupational Therapy student at The Hong Kong Polytechnic University.">
+  <meta property="og:title" content="{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}">
+  <meta property="og:description" content="Learning notes and reflections by Yu Ching, an Occupational Therapy student at The Hong Kong Polytechnic University.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wanyc-web.github.io{{ page.url }}">
   <style>
     :root { color-scheme: light dark; --text:#222; --muted:#666; --bg:#fff; --line:#ddd; }
     @media (prefers-color-scheme: dark) { :root { --text:#eee; --muted:#aaa; --bg:#111; --line:#333; } }
