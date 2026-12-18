@@ -51,10 +51,10 @@ title: Conference Notes - The 3rd International Conference on Education Innovati
 
 ## Useful References: 
 
-- Chan, K., Kor, P. P. K., Liu, J. Y. W., Cheung, K., Lai, T., & Kwan, R. Y. C. (2024). The use of immersive virtual reality training for developing nontechnical skills among nursing students: Multimethods study. Asian/Pacific Island Nursing Journal, 8, e58818. https://doi.org/10.2196/58818
+- Chan, K., Kor, P. P. K., Liu, J. Y. W., Cheung, K., Lai, T., & Kwan, R. Y. C. (2024). The Use of Immersive Virtual Reality Training for Developing Nontechnical Skills Among Nursing Students: Multimethods Study. Asian/Pacific Island Nursing Journal, 8, e58818. https://doi.org/10.2196/58818
 
-- Law, M., Cooper, B., Strong, S., Stewart, D., Rigby, P., & Letts, L. (1996). The Person-Environment-Occupation model: A transactive approach to occupational performance. Canadian Journal of Occupational Therapy, 63(1), 9–23. https://doi.org/10.1177/000841749606300103
+- Law, M., Cooper, B., Strong, S., Stewart, D., Rigby, P., & Letts, L. (1996). The Person-Environment-Occupation model: A Transactive Approach to Occupational Performance. Canadian Journal of Occupational Therapy, 63(1), 9–23. https://doi.org/10.1177/000841749606300103
 
-- Tham, C. C. Y., So, H. Y., Lui, C. T., Chan, D. T. M., Chan, Y. K., Chang, W. C., Chao, D. V. K., Chee, Y. E., Cheung, Y. F., Chu, P. S. K., Leung, T. N., Leung, W. K., Mak, S. M., Pang, F. C., Wong, E. W. Y., Wong, Y. C., Wu, C. W. Y., Yung, H. W., Chan, L. C. N., . . . Li, P. K. T. (2026). Hong Kong Academy of Medicine position statement on artificial intelligence in postgraduate medical education. Hong Kong Medical Journal, 32. Advance online publication. https://www.hkmj.org/earlyrelease/hkmj2615533.htm
+- Tham, C. C. Y., So, H. Y., Lui, C. T., Chan, D. T. M., Chan, Y. K., Chang, W. C., Chao, D. V. K., Chee, Y. E., Cheung, Y. F., Chu, P. S. K., Leung, T. N., Leung, W. K., Mak, S. M., Pang, F. C., Wong, E. W. Y., Wong, Y. C., Wu, C. W. Y., Yung, H. W., Chan, L. C. N., . . . Li, P. K. T. (2026). Hong Kong Academy of Medicine's Position Statement on Artificial Intelligence in Postgraduate Medical Education. Hong Kong Medical Journal, 32. Advance Online Publication. https://www.hkmj.org/earlyrelease/hkmj2615533.htm
 
 [^1]: Please refer to my [previous post](https://wanyc-web.github.io/posts/why-play-is-a-childs-occupation/) for definitions and examples of occupations.
