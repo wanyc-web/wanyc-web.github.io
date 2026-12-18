@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Conference Notes: The 3rd International Conference on Education Innovations in Health Sciences and Clinical Education, The Hong Kong Polytechnic University.
+title: Conference Notes - The 3rd International Conference on Education Innovations in Health Sciences and Clinical Education, The Hong Kong Polytechnic University.
 ---
 
 ## Some key terms: 
