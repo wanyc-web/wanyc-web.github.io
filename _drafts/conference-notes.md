@@ -1,68 +1,59 @@
-# Conference notes — 17–18 December 2026
+## layout: post
+## title: Conference Notes: The 3rd International Conference on Education Innovations in Health Sciences and Clinical Education, The Hong Kong Polytechnic University.
 
-The 3rd International Conference on Education Innovations in Health Sciences and Clinical Education, PolyU.
+## Some key terms: 
+- Person-Environment-Occupation (PEO) model: A model in Occupational Therapy developed by a group of Canadian researchers from McMaster University in 1996. It describes "Occupational Performance" as the fit between a person, their environment, and the occupations[^1] they are expected to or want to engage in. If participation is difficult, the problem may not be only within the client/patient; changing the environment or the occupation can also improve the fit. (E.g. A child with ADHD (過度活躍症) finds it challenging to complete a writing test. The "issue" may lie within the child him/herself due to the condition, but it may also be within the environment, or the task of completing the exam in an hour. So, we could put the child in a quieter room, or apply for extra time arrangements.)
 
-These are yc's remembered points from 18 December, matched to public sources. They are notes for yc to write from herself, not a finished post.
+- Therapeutic Relationship (治療關係) : 
 
-## 1. APSS — Virtual Assistant TIMS (VAT)
+## Some background on the conference: 
+- Sponsored by PolyU's Teaching Development Grant 2025 - 2028, the conference was held to share innovative teaching and clinical-education practices, linking together educators, clinicians, researchers, and students in health-sciences education. Keynote speakers, including Professor Aliki Thomas and Professor Grace Ngai, amongst others, emphasised how health-sciences teaching should evolve with the times, especially with the rise of AI, to craft an inclusive learning environment for all.
 
-What yc remembered:
-- An app for students to take a photo of a professor's slides they don't understand, then it explains each concept in detail
-- Usage is kind of like WhatsApp, 24/7 service
-- An LLM specifically tailored to the department's courses
-- Podcasts, summaries etc. can be made
+## What I found particularly interesting: 
 
-Matched source:
-- PolyU describes Virtual Assistant TIMS (VAT), led by Dr Rodney Chu in APSS, as a GenAI chatbot that responds through WhatsApp, with real-time lecture summaries, knowledge assistance, podcast, photo search and verbal search. Teachers upload teaching materials, so answers stay close to the course.
-- The podcast system turns handouts and video content into dialogue-style episodes for preparation and revision.
+- 1. Hong Kong Academy of Medicine (HKAM) - How We Use AI in Medicine as Future Professionals 
 
-Reference: https://www.polyu.edu.hk/publications/excelximpact/issue/202516/education/leading-the-tech-wave-to-teach-digital-natives
+  -   Dr Hing Yu So emphasised that AI should not simply be added to pedagogy in medicine or health-sciences disciplines as a new tool. Instead, medical training itself needs to change, as AI is already changing how doctors and patients think, communicate, and make clinical decisions. For example, patients nowadays may follow AI's advice blindly when first confronted with symptoms, and believe that AI is the sole truth, despite the fact that AI cannot be used entirely as medical advice.  
 
-## 2. School of Nursing — Virtual Hospital
+  - Impact on teaching and learning: Trainees must show that they understand a case fully, rather than copying an AI-generated answer and submitting it as their own work. For lecturers, they would also need to model responsible AI usage and judge trainees fairly. During clinical placements, hospitals and non-governmental organisations (NGOs) should also emphasise organisational policies on privacy, ethics, accountability, and when AI may be used. 
 
-What yc remembered:
-- Virtual hospital game
-- Enables students to have a taste of how placement will be like
-- At least 2000+ scenarios to train their adaptation skills
+  - Key takeaway: AI competence should become part of our clinical competence, not a separate technical skill.
+  
+- 2. The Hong Kong Polytechnic University's School of Nursing (SN) — Using AI to build a Virtual Hospital, Enhancing Student Engagement 
 
-Matched source — check the number:
-- PolyU's public pages say 11 games, five scenarios (Clinical Practicum Orientation, Challenges of Delirium, Managing Multitasks, Prevention of Errors, Potential Heart Attack), and **more than 1,200 combinations** of randomised situations and multiple choices.
-- So if writing this up, either use 1,200+ from the public source, or say the conference mentioned a higher updated number — don't state 2,000+ as a verified public figure yet.
+  - Virtual Hospital: It was developed during the COVID-19 pandemic by the SN research team led by Dr Kitty Chan and Dr Justina Liu, and team members included Dr Kin Cheung, Mr Timothy Lai, and Dr Patrick Kor. At the time, face-to-face teaching and clinical placements were disrupted, but nursing students still needed to gain clinical experience, which led to the development of the system. 
+  
+  - Highlights of the Hospital: It includes 11 games, 5 scenarios (Clinical Practicum Orientation, Challenges of Delirium, Managing Multitasks, Prevention of Errors, Potential Heart Attack), and 1200+ randomised combinations, designed to simulate a complex, chaotic multi-bed ward so students practise situation awareness, prioritisation, decision-making, communication and flexibility under disruption. Cantonese speech recognition and voice recording let students respond to avatar patients or ward staff before acting, and MCQs appear after actions for student reflection. 
+  
+  - User interface: An immersive Virtual Reality (VR) headset with a handheld controller was built in Unity Pro. The virtual ward has 3 cubicles with 6 beds each. Cues such as a ringing call bell, clinical pitfalls, patient deployment and emergency incidents further train students' non-technical skills, such as situational awareness, flexibility in emergencies, decision-making, and communication.
 
-Reference: https://www.polyu.edu.hk/media/media-releases/2022/0815_polyu-pioneers-nursing-education-with-first-of-its-kind-vr-learning-system-virtual-hospital/
+- 3. The Hong Kong Polytechnic University's Department of Applied Social Sciences (APSS): Incorporation of a Virtual Assistant in Students' Learning Journey
 
-## 3. Hong Kong Academy of Medicine — AI in postgraduate medical education
+  - The department's Virtual Assistant TIMS (VAT) was an initiative led by Dr Rodney Chu. Its GenAI chatbot responds to student queries through WhatsApp, with real-time lecture summaries, knowledge assistance, podcast, photo search and verbal search. Teachers upload teaching materials, such as lecture notes or tutorial worksheets, ahead of time, so the large language model (LLM)'s answers stay close to the course.
+  
+  - The podcast system turns handouts and video content into dialogue-style episodes for preparation and revision, streamlining course content into a single database that is easily accessible to students whenever and wherever they need it.
 
-What yc remembered:
-- HK Academy of Medicine (for postgraduates who take medicine as a second degree / specialist training) and how they incorporate AI in teaching
+- Key takeaway: VAT does NOT replace lecturers, but rather gives students a quicker way to ask questions, understand difficult concepts and review course materials in different formats.
 
-Matched source:
-- HKAM published a position statement on AI in postgraduate medical education in the Hong Kong Medical Journal on 7 October 2026.
-- Five domains: AI literacy and capability expectations; curriculum and pedagogical strategies; AI innovations for medical assessment; faculty development; governance, policy and institutional readiness.
-- The point is safe, ethical, competent use — clinicians should be able to appraise, use and question AI, not follow it blindly.
+- 4. The University of Queensland (UQ), Australia - Inclusivity, and Why It Matters
 
-Reference: https://www.hkmj.org/earlyrelease/hkmj2615533.htm
+  - Dr Felipe Retamal-Walter illustrated his beliefs on inclusive course design with a keynote lecture on support for students with special circumstances at UQ. At UQ, support is based on how a student’s circumstances affect participation in study, rather than on the name of a diagnosis. An Accessibility and Welfare Adviser can prepare a Student Access Plan, which explains the reasonable adjustments a student needs, such as flexible attendance, assignment extensions, changes to group work, or learning materials in another format. The plan does not include the student’s medical diagnosis or detailed clinical information. Professors are told only about the functional impact that is relevant to study and the adjustments they need to make. This protects the student’s privacy while still giving teachers enough information to teach inclusively.
+  
+  - Key takeaway: The course and learning environment should adapt to the student where possible, instead of forcing the student to change or disclose private information first.
+  
+## Why this matters in OT: 
 
-## 4. UQ inclusivity — design the course, don't fix the student
+- In times of rapidly evolving technology, AI can support our clinical reasoning, but it cannot replace the therapeutic relationship, observations, and, most importantly, our professional judgement. A competent occupational therapist still needs to understand the client's routines, values, and home environment to design tailored interventions and promote rehabilitation. Regarding accessibility, just as learning support in different formats can facilitate students' understanding of lecture content, patient education or exercise programs may also need to be provided in various modes, such as step-by-step instructions, verbally guided recall (e.g. MoCA test for dementia screening), short videos, or picturebook formats.  
 
-What yc remembered:
-- Inclusivity in UQ
-- Need to design courses to suit the student's needs, not change the student and force them to disclose their diagnosis to the academic team in hopes of getting an accommodation plan
+- All in all, the conference reminded me that participation is not only about riding the person of their disabilities and "fixing" them; it is also about designing environments and occupations that people can actually take part in.
 
-Matched source:
-- UQ says support is based on how circumstances affect participation in study, not on a specific diagnosis.
-- A Student Access Plan (SAP) does not include medical diagnoses or detailed clinical information; only verified functional impacts relevant to study are shared with teaching staff.
+## Useful References: 
 
-Reference: https://my.uq.edu.au/node/2769
+- Chan, K., Kor, P. P. K., Liu, J. Y. W., Cheung, K., Lai, T., & Kwan, R. Y. C. (2024). The use of immersive virtual reality training for developing nontechnical skills among nursing students: Multimethods study. Asian/Pacific Island Nursing Journal, 8, e58818. https://doi.org/10.2196/58818
 
-## One line linking all four
+- Law, M., Cooper, B., Strong, S., Stewart, D., Rigby, P., & Letts, L. (1996). The Person-Environment-Occupation model: A transactive approach to occupational performance. Canadian Journal of Occupational Therapy, 63(1), 9–23. https://doi.org/10.1177/000841749606300103
 
-Good education design adapts to the learner; the learner should not have to squeeze themselves into a rigid system.
+- Tham, C. C. Y., So, H. Y., Lui, C. T., Chan, D. T. M., Chan, Y. K., Chang, W. C., Chao, D. V. K., Chee, Y. E., Cheung, Y. F., Chu, P. S. K., Leung, T. N., Leung, W. K., Mak, S. M., Pang, F. C., Wong, E. W. Y., Wong, Y. C., Wu, C. W. Y., Yung, H. W., Chan, L. C. N., . . . Li, P. K. T. (2026). Hong Kong Academy of Medicine position statement on artificial intelligence in postgraduate medical education. Hong Kong Medical Journal, 32. Advance online publication. https://www.hkmj.org/earlyrelease/hkmj2615533.htm
 
-## Possible post shape, in yc's existing template
-
-- The question I had: ?
-- Some key terms: ?
-- What I learnt: the four points above, in yc's own words
-- Why this matters in OT: person–environment fit — change the environment / course design, not only the person
-- Useful References: the four links above
+## Key: 
+[^1]: Please refer to my previous post for definitions and examples of occupations.
